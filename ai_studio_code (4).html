@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homecraft Engineering & Construction | Luxury Prefab Modular Houses</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0D0F',
+            charcoal: '#16191D',
+            champagne: '#C8A464',
+            champagneLight: '#E6CFA0',
+            ivory: '#F7F3EC',
+            slateMuted: '#A1A6AE',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #0B0D0F; color: #F7F3EC; font-family: 'Plus Jakarta Sans', sans-serif; }
+    .gold-grad { background: linear-gradient(135deg, #C8A464 0%, #E6CFA0 55%, #B08B4A 100%); }
+    .gold-text { background: linear-gradient(135deg, #C8A464 0%, #E6CFA0 60%, #C8A464 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  </style>
+</head>
+<body class="antialiased selection:bg-champagne selection:text-obsidian">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/92 backdrop-blur-md border-b border-champagne/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl border border-champagne/60 bg-charcoal flex items-center justify-center text-champagne font-serif font-bold text-lg">H</div>
+        <div>
+          <span class="font-serif text-lg sm:text-xl font-bold text-ivory tracking-wide block leading-none">HOMECRAFT</span>
+          <span class="text-[9px] uppercase tracking-[0.26em] text-champagne">Engineering &amp; Construction</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-xs font-medium text-slateMuted">
+        <a href="#about" class="hover:text-champagneLight transition">About</a>
+        <a href="#why-prefab" class="hover:text-champagneLight transition">Why Prefab</a>
+        <a href="#technology" class="hover:text-champagneLight transition">LGSF Tech</a>
+        <a href="#gallery" class="hover:text-champagneLight transition">House Designs</a>
+        <a href="#process" class="hover:text-champagneLight transition">Process</a>
+        <a href="#contact" class="hover:text-champagneLight transition">Enquiry</a>
+        <a href="tel:+918527505499" class="px-4 py-2 rounded-full gold-grad text-obsidian font-bold">📞 85275 05499</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button onclick="openAdminModal()" class="px-3.5 py-1.5 rounded-full border border-champagne/50 text-champagneLight text-xs font-semibold hover:bg-champagne/10">Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. CINEMATIC HERO SECTION -->
+  <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-obsidian">
+    <img src="https://images.unsplash.com/photo-1767711384997-6804f4b54997?auto=format&fit=crop&w=1800&q=85" alt="Homecraft Luxury Prefab House" class="absolute inset-0 w-full h-full object-cover opacity-50" />
+    <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/85 to-obsidian/35"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-24">
+      <div class="max-w-2xl space-y-6">
+        <span class="inline-block px-4 py-1.5 rounded-full border border-champagne/50 bg-charcoal/80 text-champagneLight text-[11px] uppercase tracking-[0.24em]">
+          Engineered • Customisable • Built For Your Vision
+        </span>
+        <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.08] text-ivory">
+          Luxury <span class="gold-text">Prefab Modular</span> Houses
+        </h1>
+        <p class="text-slateMuted text-base sm:text-lg leading-relaxed">
+          Precision-engineered LGSF cottages, A-Frame villas, resorts, and residential homes designed for rapid installation, 30-year structural warranty, and up to 100-year life.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#gallery" class="px-7 py-4 rounded-full gold-grad text-obsidian font-bold text-sm shadow-xl hover:opacity-95 transition">Explore House Designs</a>
+          <a href="#contact" class="px-7 py-4 rounded-full border border-champagne text-champagneLight font-semibold text-sm hover:bg-champagne/10 transition">Request Consultation</a>
+          <button onclick="downloadCatalogue()" class="px-6 py-4 rounded-full bg-charcoal border border-white/15 text-ivory text-sm font-medium hover:border-champagne transition">⬇ Download Catalogue</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT HOMECRAFT -->
+  <section id="about" class="py-24 bg-ivory text-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-5">
+          <span class="text-xs uppercase tracking-[0.28em] text-[#8A6A32] font-bold">01 | About Homecraft</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-bold">Engineered Modular Excellence</h2>
+          <p class="text-obsidian/80 leading-relaxed">
+            <strong>Homecraft Engineering &amp; Construction</strong> specialises in modular and prefabricated houses and cottages designed for efficient factory fabrication, transportation, and rapid site installation. Our aim is to make quality prefab construction understandable, customisable, and practical for homeowners, resorts, and Airbnb operators.
+          </p>
+          <div class="grid grid-cols-3 gap-4 pt-4">
+            <div class="p-4 rounded-2xl bg-white border border-champagne/30"><p class="font-serif text-xl font-bold text-[#8A6A32]">Engineered</p><p class="text-xs text-obsidian/70 mt-1">LGSF steel framing with mechanical fastening</p></div>
+            <div class="p-4 rounded-2xl bg-white border border-champagne/30"><p class="font-serif text-xl font-bold text-[#8A6A32]">Modular</p><p class="text-xs text-obsidian/70 mt-1">Rapid transport &amp; clean site assembly</p></div>
+            <div class="p-4 rounded-2xl bg-white border border-champagne/30"><p class="font-serif text-xl font-bold text-[#8A6A32]">Custom</p><p class="text-xs text-obsidian/70 mt-1">Tailored floor plans, finishes &amp; cladding</p></div>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border-2 border-champagne/50 shadow-2xl aspect-[4/3]">
+          <img src="https://images.unsplash.com/photo-1723663561534-9b129f182785?auto=format&fit=crop&w=1200&q=85" alt="Homecraft Villa" class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. WHY CHOOSE PREFAB -->
+  <section id="why-prefab" class="py-20 bg-charcoal border-y border-champagne/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.28em] text-champagne font-semibold">02 | Value Proposition</span>
+        <h2 class="font-serif text-4xl font-bold text-ivory mt-2">Why Choose Prefabricated Homes</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-obsidian border border-champagne/25"><h3 class="font-serif text-xl text-champagneLight font-bold mb-2">Time-Effectiveness</h3><p class="text-sm text-slateMuted">Controlled factory fabrication reduces weather-related site delays.</p></div>
+        <div class="p-6 rounded-2xl bg-obsidian border border-champagne/25"><h3 class="font-serif text-xl text-champagneLight font-bold mb-2">Flexibility</h3><p class="text-sm text-slateMuted">Modular components can be relocated or adapted for permanent or resort use.</p></div>
+        <div class="p-6 rounded-2xl bg-obsidian border border-champagne/25"><h3 class="font-serif text-xl text-champagneLight font-bold mb-2">Sustainability</h3><p class="text-sm text-slateMuted">Controlled manufacturing minimises site waste and environmental disturbance.</p></div>
+        <div class="p-6 rounded-2xl bg-obsidian border border-champagne/25"><h3 class="font-serif text-xl text-champagneLight font-bold mb-2">Cost-Effectiveness</h3><p class="text-sm text-slateMuted">Simultaneous factory &amp; foundation work reduces rework and construction time.</p></div>
+        <div class="p-6 rounded-2xl bg-obsidian border border-champagne/25"><h3 class="font-serif text-xl text-champagneLight font-bold mb-2">Quality Control</h3><p class="text-sm text-slateMuted">Factory precision ensures consistent dimensions, joints, and finishing.</p></div>
+        <div class="p-6 rounded-2xl bg-obsidian border border-champagne/25"><h3 class="font-serif text-xl text-champagneLight font-bold mb-2">30-Year Warranty</h3><p class="text-sm text-slateMuted">Engineered for up to 100-year cottage life with 30-year structural warranty.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 & 5. LGSF TECHNOLOGY, CONSTRUCTION SOLUTIONS & MATERIALS -->
+  <section id="technology" class="py-20 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-16">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs uppercase tracking-[0.28em] text-champagne font-semibold">03 | LGSF Technology &amp; Materials</span>
+        <h2 class="font-serif text-4xl font-bold text-ivory mt-2">Complete Construction Solutions</h2>
+        <p class="text-sm text-slateMuted mt-3">Light Gauge Steel Framing (LGSF) engineered through Design → Fabrication → Assembly → Site Installation.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-5 rounded-2xl bg-charcoal border border-champagne/25"><p class="text-xs text-champagne font-bold uppercase">Structure</p><p class="text-sm text-slateMuted mt-1">LGSF / Light-Gauge Steel &amp; GI/MS steel framing</p></div>
+        <div class="p-5 rounded-2xl bg-charcoal border border-champagne/25"><p class="text-xs text-champagne font-bold uppercase">Sheathing &amp; Insulation</p><p class="text-sm text-slateMuted mt-1">OSB / Cement Fibre Boards + Rock Wool / Glass Wool thermal &amp; acoustic insulation</p></div>
+        <div class="p-5 rounded-2xl bg-charcoal border border-champagne/25"><p class="text-xs text-champagne font-bold uppercase">Exterior &amp; Roof</p><p class="text-sm text-slateMuted mt-1">Wood-finish cement siding, pine cladding, waterproofing membrane &amp; asphalt shingles</p></div>
+        <div class="p-5 rounded-2xl bg-charcoal border border-champagne/25"><p class="text-xs text-champagne font-bold uppercase">Interior &amp; Services</p><p class="text-sm text-slateMuted mt-1">Pine wood finishes, laminated wooden flooring, glazing, plumbing &amp; electrical fit-out</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PREMIUM HOUSE DESIGN GALLERY (SEPARATE GALLERY PER HOUSE) -->
+  <section id="gallery" class="py-24 bg-ivory text-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs uppercase tracking-[0.28em] text-[#8A6A32] font-bold">04 | Curated Reference Showcase</span>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold mt-2">Prefab House Design Gallery</h2>
+        <p class="text-xs text-obsidian/70 mt-2">All visuals are design references. Click any house design to open its dedicated photo gallery &amp; specifications.</p>
+      </div>
+
+      <div id="house-filter-tabs" class="flex flex-wrap justify-center gap-2 mb-10"></div>
+      <div id="houses-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- 7 & 8. CUSTOMISATION & CONSTRUCTION PROCESS -->
+  <section id="process" class="py-20 bg-charcoal border-t border-champagne/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-12">
+      <div class="space-y-5">
+        <span class="text-xs uppercase tracking-[0.28em] text-champagne font-semibold">Customisation Options</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory">Designed Around Your Vision</h2>
+        <p class="text-sm text-slateMuted">Floor plans, bedrooms, decks, pine/wood tones, siding colours, roofing, electrical/plumbing layouts, and site slope foundations are fully customisable.</p>
+        <div class="p-5 rounded-2xl bg-obsidian border border-champagne/30">
+          <p class="text-xs uppercase tracking-widest text-champagne font-bold mb-3">Payment Schedule</p>
+          <div class="grid grid-cols-3 gap-3 text-center">
+            <div><p class="font-serif text-2xl font-bold text-champagneLight">50%</p><p class="text-[11px] text-slateMuted">Advance</p></div>
+            <div><p class="font-serif text-2xl font-bold text-champagneLight">40%</p><p class="text-[11px] text-slateMuted">Factory Structure</p></div>
+            <div><p class="font-serif text-2xl font-bold text-champagneLight">10%</p><p class="text-[11px] text-slateMuted">Handover</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <span class="text-xs uppercase tracking-[0.28em] text-champagne font-semibold">8-Step Execution</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory">Construction Process</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+          <div class="p-3 rounded-xl bg-obsidian border border-champagne/20"><b class="text-champagne">01</b><br>Consultation</div>
+          <div class="p-3 rounded-xl bg-obsidian border border-champagne/20"><b class="text-champagne">02</b><br>Concept</div>
+          <div class="p-3 rounded-xl bg-obsidian border border-champagne/20"><b class="text-champagne">03</b><br>Engineering</div>
+          <div class="p-3 rounded-xl bg-obsidian border border-champagne/20"><b class="text-champagne">04</b><br>Quotation</div>
+          <div class="p-3 rounded-xl bg-obsidian border border-champagne/20"><b class="text-champagne">05</b><br>Fabrication</div>
+          <div class="p-3 rounded-xl bg-obsidian border border-champagne/20"><b class="text-champagne">06</b><br>Transport</div>
+          <div class="p-3 rounded-xl bg-obsidian border border-champagne/20"><b class="text-champagne">07</b><br>Installation</div>
+          <div class="p-3 rounded-xl bg-obsidian border border-champagne/20"><b class="text-champagne">08</b><br>Handover</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CONTACT & ENQUIRY FORM -->
+  <section id="contact" class="py-24 bg-obsidian">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+      <div class="space-y-5">
+        <span class="text-xs uppercase tracking-[0.28em] text-champagne font-semibold">Start Your Project</span>
+        <h2 class="font-serif text-4xl font-bold text-ivory">Let&apos;s Create Your Perfect Prefab Home</h2>
+        <p class="text-sm text-slateMuted">📍 E41, Sec 63, Noida, U.P. – 201301</p>
+        <p class="text-sm text-slateMuted">✉️ Homecraftmodulars@gmail.com</p>
+        <p class="text-sm text-slateMuted">📞 8527505499 • 9315884792 • 8081123058 • 9315808961</p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="https://wa.me/918527505499?text=Hello%20Homecraft%20Engineering%2C%20I%20would%20like%20a%20consultation%20for%20a%20prefab%20modular%20house." target="_blank" class="px-6 py-3 rounded-full bg-[#25D366] text-white font-semibold text-sm">💬 WhatsApp Consultation</a>
+          <a href="mailto:Homecraftmodulars@gmail.com" class="px-6 py-3 rounded-full border border-champagne text-champagneLight font-semibold text-sm">✉️ Email Us</a>
+        </div>
+      </div>
+
+      <form onsubmit="submitEnquiry(event)" class="bg-charcoal p-6 sm:p-8 rounded-3xl border border-champagne/35 space-y-4">
+        <h3 class="font-serif text-2xl font-bold text-champagneLight">Project Enquiry Form</h3>
+        <input required id="eq-name" placeholder="Full Name" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+        <input required id="eq-phone" type="tel" placeholder="Mobile / WhatsApp Number" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+        <input id="eq-loc" placeholder="Site Location (City / State)" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white" />
+        <select id="eq-design" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white"></select>
+        <textarea id="eq-msg" rows="2" placeholder="Area requirement or customisation notes..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white"></textarea>
+        <button class="w-full py-3.5 rounded-full gold-grad text-obsidian font-bold text-sm">Submit &amp; Connect on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-charcoal border-t border-champagne/25 py-8 text-center text-xs text-slateMuted">
+    © 2026 Homecraft Engineering &amp; Construction • E41, Sec 63, Noida, U.P. - 201301 • Terms &amp; Conditions Apply
+  </footer>
+
+  <!-- INDIVIDUAL HOUSE DETAIL MODAL + FULLSCREEN LIGHTBOX -->
+  <div id="house-modal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm overflow-y-auto p-4">
+    <div class="max-w-5xl mx-auto bg-charcoal border border-champagne/40 rounded-3xl p-6 sm:p-8 my-6 relative">
+      <button onclick="document.getElementById('house-modal').classList.add('hidden')" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-obsidian border border-champagne/40 text-ivory font-bold">✕</button>
+      <span id="hm-cat" class="text-xs uppercase tracking-widest text-champagne font-bold"></span>
+      <h2 id="hm-title" class="font-serif text-3xl sm:text-4xl font-bold text-ivory mt-1"></h2>
+      <p id="hm-desc" class="text-sm text-slateMuted mt-2 max-w-2xl"></p>
+      <div id="hm-photos" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-6"></div>
+      <div class="mt-8 pt-5 border-t border-white/10 flex flex-wrap gap-3 justify-between items-center">
+        <p class="text-xs text-slateMuted">All visuals are design references. Dimensions &amp; materials can be customised.</p>
+        <a id="hm-enquire" href="#contact" onclick="document.getElementById('house-modal').classList.add('hidden')" class="px-6 py-3 rounded-full gold-grad text-obsidian font-bold text-sm">Enquire About This Design</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN LIGHTBOX WITH NEXT/PREV -->
+  <div id="lightbox" class="hidden fixed inset-0 z-[60] bg-black/95 flex items-center justify-center p-4">
+    <button onclick="document.getElementById('lightbox').classList.add('hidden')" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-charcoal border border-champagne/50 text-white font-bold">✕</button>
+    <button onclick="stepLightbox(-1)" class="absolute left-4 sm:left-8 w-11 h-11 rounded-full bg-charcoal/90 border border-champagne/50 text-champagne text-xl">‹</button>
+    <img id="lb-img" src="" class="max-h-[85vh] max-w-[90vw] object-contain rounded-xl" />
+    <button onclick="stepLightbox(1)" class="absolute right-4 sm:right-8 w-11 h-11 rounded-full bg-charcoal/90 border border-champagne/50 text-champagne text-xl">›</button>
+  </div>
+
+  <!-- MOBILE-FRIENDLY ADMIN DASHBOARD MODAL -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-charcoal text-ivory w-full max-w-5xl max-h-[92vh] overflow-y-auto rounded-3xl p-5 sm:p-8 border border-champagne/50 relative">
+      <button onclick="document.getElementById('admin-modal').classList.add('hidden')" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-obsidian border border-champagne/40 font-bold">✕</button>
+
+      <!-- Admin Login View (Zero hardcoded passwords in frontend) -->
+      <div id="admin-login" class="max-w-sm mx-auto py-8 space-y-4">
+        <h2 class="font-serif text-3xl font-bold text-center text-champagneLight">Homecraft Admin</h2>
+        <p class="text-xs text-center text-slateMuted">Firebase Authenticated Portal</p>
+        <input id="adm-user" placeholder="Username (e.g. HOME12)" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm" />
+        <input id="adm-pass" type="password" placeholder="Password" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm" />
+        <button onclick="alert('In production, this signs into Firebase Auth via custom token / mapped email. Click Preview Admin below to test full CRUD on your phone.')" class="w-full py-3 rounded-full gold-grad text-obsidian font-bold text-sm">Sign In with Firebase</button>
+        <button onclick="enterAdminPanel()" class="w-full py-2.5 rounded-full border border-champagne/50 text-champagneLight text-xs font-semibold">Open Interactive Admin CRUD (Preview Mode)</button>
+      </div>
+
+      <!-- Admin CRUD Panel -->
+      <div id="admin-panel" class="hidden space-y-6">
+        <h2 class="font-serif text-3xl font-bold text-champagneLight">House Design &amp; Gallery Manager</h2>
+
+        <!-- Add / Edit House Form -->
+        <form onsubmit="saveHouse(event)" class="bg-obsidian p-5 rounded-2xl border border-champagne/30 space-y-4">
+          <h3 id="form-heading" class="font-serif text-xl text-ivory">Add New House Design</h3>
+          <input type="hidden" id="edit-house-id" />
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <input required id="h-name" placeholder="House Name (e.g. Alpine A-Frame 2BHK)" class="px-3 py-2.5 rounded-xl bg-charcoal border border-white/15 text-sm" />
+            <select id="h-cat" class="px-3 py-2.5 rounded-xl bg-charcoal border border-white/15 text-sm">
+              <option>A-Frame Villas</option><option>Hill Cottages</option><option>Modular Bungalows</option><option>Resort Pods &amp; Cabins</option><option>Two-Storey Prefab</option>
+            </select>
+            <label class="flex items-center gap-2 text-xs px-3 py-2 rounded-xl bg-charcoal border border-white/15">
+              <input type="checkbox" id="h-pub" checked class="accent-champagne" /> Publish Immediately
+            </label>
+          </div>
+          <textarea required id="h-desc" rows="2" placeholder="Built-up area, bedrooms, LGSF specs..." class="w-full px-3 py-2.5 rounded-xl bg-charcoal border border-white/15 text-sm"></textarea>
+
+          <div>
+            <label class="block text-xs text-champagne mb-1">Upload Multiple Photos (Preview before publishing)</label>
+            <input id="h-files" multiple type="file" accept="image/*" onchange="previewHouseFiles(this.files)" class="text-xs" />
+            <div id="h-preview" class="flex flex-wrap gap-2 mt-2"></div>
+          </div>
+
+          <div class="flex gap-2">
+            <button type="submit" class="px-6 py-2.5 rounded-full gold-grad text-obsidian font-bold text-sm">Save House Design</button>
+            <button type="button" onclick="resetAdminForm()" class="px-4 py-2.5 rounded-full border border-white/20 text-xs">Clear</button>
+          </div>
+        </form>
+
+        <!-- Existing Houses List with Photo Count, Edit, Rearrange, Publish/Hide, Delete -->
+        <div id="admin-houses-list" class="space-y-4"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const initialHouses = [
+      {
+        id: 'h1',
+        name: '"A" Frame 2BHK Villa (Reference)',
+        cat: 'A-Frame Villas',
+        published: true,
+        desc: 'Iconic steep-gable A-Frame 2BHK prefab villa with elevated balcony deck, steel truss bracing, and warm timber cladding. Ideal for hill resorts & homestays.',
+        photos: [
+          'https://images.unsplash.com/photo-1767711384997-6804f4b54997?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1723663561534-9b129f182785?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1786815151687-650e337e5850?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'h2',
+        name: 'T-Shaped 560 Sq.Ft. Prefab Home (Reference)',
+        cat: 'Modular Bungalows',
+        published: true,
+        desc: 'Single-storey 2 Bedrooms + 1 Bathroom + Kitchen (9x7) + Living/Dining (14x13) + Front Porch (14x5). Efficient T-shaped LGSF layout (10.5m x 7.8m).',
+        photos: [
+          'https://images.unsplash.com/photo-1568741416401-33a8c8665b1f?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1795204788955-171326bb0f60?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'h3',
+        name: 'Elevated Hillside Resort Cottage (Reference)',
+        cat: 'Hill Cottages',
+        published: true,
+        desc: 'LGSF elevated stilt cottage engineered for sloped hill terrain, featuring timber deck railings and panoramic sliding glass doors.',
+        photos: [
+          'https://plus.unsplash.com/premium_photo-1661876567457-d9bd96f4b67f?auto=format&fit=crop&w=1200&q=85',
+          'https://plus.unsplash.com/premium_photo-1686090450479-370d5ddf4de1?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'h4',
+        name: 'Contemporary Timber & Glass Cabin (Reference)',
+        cat: 'Resort Pods & Cabins',
+        published: true,
+        desc: 'Luxury resort cabin with illuminated timber deck, floor-to-ceiling glazing, and acoustic rock-wool insulation.',
+        photos: [
+          'https://plus.unsplash.com/premium_photo-1686090450346-f418fff5486e?auto=format&fit=crop&w=1200&q=85'
+        ]
+      }
+    ];
+
+    let houses = JSON.parse(localStorage.getItem('hc_houses')) || initialHouses;
+    let activeCat = 'All';
+    let stagedPhotos = [];
+    let lbPhotos = [];
+    let lbIndex = 0;
+
+    function persist() {
+      localStorage.setItem('hc_houses', JSON.stringify(houses));
+      renderPublicGallery();
+      renderAdminHouses();
+    }
+
+    function renderPublicGallery() {
+      const pubHouses = houses.filter(h => h.published);
+      const cats = ['All', ...new Set(pubHouses.map(h => h.cat))];
+      document.getElementById('house-filter-tabs').innerHTML = cats.map(c =>
+        `<button onclick="activeCat='${c}';renderPublicGallery()" class="px-4 py-2 rounded-full text-xs font-semibold transition ${activeCat === c ? 'bg-obsidian text-champagneLight' : 'bg-white border border-champagne/30 text-obsidian'}">${c}</button>`
+      ).join('');
+
+      const list = activeCat === 'All' ? pubHouses : pubHouses.filter(h => h.cat === activeCat);
+      document.getElementById('houses-grid').innerHTML = list.map(h => `
+        <div onclick="openHouse('${h.id}')" class="group bg-white rounded-3xl overflow-hidden border border-champagne/30 shadow-md hover:shadow-2xl transition cursor-pointer flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-charcoal">
+            <img src="${h.photos[0] || ''}" alt="${h.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-obsidian/85 text-champagneLight text-[11px] font-semibold">${h.photos.length} Photos</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-[11px] uppercase tracking-widest text-[#8A6A32] font-bold">${h.cat}</span>
+              <h3 class="font-serif text-2xl font-bold mt-1">${h.name}</h3>
+              <p class="text-xs text-obsidian/70 mt-2 line-clamp-2">${h.desc}</p>
+            </div>
+            <p class="text-xs font-bold text-[#8A6A32] mt-4">View House Gallery →</p>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('eq-design').innerHTML = pubHouses.map(h => `<option>${h.name}</option>`).join('');
+    }
+
+    function openHouse(id) {
+      const h = houses.find(x => x.id === id);
+      if (!h) return;
+      lbPhotos = h.photos;
+      document.getElementById('hm-cat').innerText = h.cat;
+      document.getElementById('hm-title').innerText = h.name;
+      document.getElementById('hm-desc').innerText = h.desc;
+      document.getElementById('hm-photos').innerHTML = h.photos.map((url, idx) =>
+        `<img src="${url}" onclick="openLightbox(${idx})" class="w-full h-56 object-cover rounded-2xl border border-champagne/30 cursor-pointer hover:opacity-90" />`
+      ).join('');
+      document.getElementById('house-modal').classList.remove('hidden');
+    }
+
+    function openLightbox(idx) {
+      lbIndex = idx;
+      document.getElementById('lb-img').src = lbPhotos[lbIndex];
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+
+    function stepLightbox(dir) {
+      lbIndex = (lbIndex + dir + lbPhotos.length) % lbPhotos.length;
+      document.getElementById('lb-img').src = lbPhotos[lbIndex];
+    }
+
+    function submitEnquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('eq-name').value;
+      const phone = document.getElementById('eq-phone').value;
+      const loc = document.getElementById('eq-loc').value;
+      const design = document.getElementById('eq-design').value;
+      const msg = document.getElementById('eq-msg').value;
+      const wa = `https://wa.me/918527505499?text=${encodeURIComponent(`Hello Homecraft Engineering,\nName: ${name}\nPhone: ${phone}\nLocation: ${loc}\nInterested Design: ${design}\nNotes: ${msg}`)}`;
+      window.open(wa, '_blank');
+    }
+
+    function downloadCatalogue() {
+      alert('Homecraft Prefab Modular Houses & Design Showcase summary is ready. For full high-resolution PDF, contact Homecraftmodulars@gmail.com or +91 8527505499.');
+    }
+
+    function openAdminModal() { document.getElementById('admin-modal').classList.remove('hidden'); }
+    function enterAdminPanel() {
+      document.getElementById('admin-login').classList.add('hidden');
+      document.getElementById('admin-panel').classList.remove('hidden');
+      renderAdminHouses();
+    }
+
+    function previewHouseFiles(files) {
+      stagedPhotos = [];
+      const box = document.getElementById('h-preview');
+      box.innerHTML = '';
+      Array.from(files).forEach(f => {
+        const reader = new FileReader();
+        reader.onload = ev => {
+          stagedPhotos.push(ev.target.result);
+          box.innerHTML += `<img src="${ev.target.result}" class="w-16 h-16 object-cover rounded-lg border border-champagne/50" />`;
+        };
+        reader.readAsDataURL(f);
+      });
+    }
+
+    function saveHouse(e) {
+      e.preventDefault();
+      const editId = document.getElementById('edit-house-id').value;
+      const name = document.getElementById('h-name').value;
+      const cat = document.getElementById('h-cat').value;
+      const desc = document.getElementById('h-desc').value;
+      const published = document.getElementById('h-pub').checked;
+
+      if (editId) {
+        const idx = houses.findIndex(h => h.id === editId);
+        houses[idx].name = name;
+        houses[idx].cat = cat;
+        houses[idx].desc = desc;
+        houses[idx].published = published;
+        if (stagedPhotos.length) houses[idx].photos.push(...stagedPhotos);
+      } else {
+        houses.unshift({ id: 'h' + Date.now(), name, cat, desc, published, photos: stagedPhotos.length ? stagedPhotos : [initialHouses[0].photos[0]] });
+      }
+      resetAdminForm();
+      persist();
+    }
+
+    function editHouse(id) {
+      const h = houses.find(x => x.id === id);
+      document.getElementById('edit-house-id').value = h.id;
+      document.getElementById('h-name').value = h.name;
+      document.getElementById('h-cat').value = h.cat;
+      document.getElementById('h-desc').value = h.desc;
+      document.getElementById('h-pub').checked = h.published;
+      document.getElementById('form-heading').innerText = 'Edit House Design';
+    }
+
+    function resetAdminForm() {
+      document.getElementById('edit-house-id').value = '';
+      document.getElementById('h-name').value = '';
+      document.getElementById('h-desc').value = '';
+      document.getElementById('h-files').value = '';
+      document.getElementById('h-preview').innerHTML = '';
+      document.getElementById('form-heading').innerText = 'Add New House Design';
+      stagedPhotos = [];
+    }
+
+    function movePhoto(houseId, idx, dir) {
+      const h = houses.find(x => x.id === houseId);
+      const target = idx + dir;
+      if (target < 0 || target >= h.photos.length) return;
+      [h.photos[idx], h.photos[target]] = [h.photos[target], h.photos[idx]];
+      persist();
+    }
+
+    function removePhoto(houseId, idx) {
+      if (!confirm('Delete this photo?')) return;
+      houses.find(x => x.id === houseId).photos.splice(idx, 1);
+      persist();
+    }
+
+    function renderAdminHouses() {
+      document.getElementById('admin-houses-list').innerHTML = houses.map(h => `
+        <div class="bg-obsidian p-4 rounded-2xl border border-white/15 space-y-3">
+          <div class="flex flex-wrap justify-between items-center gap-2">
+            <div>
+              <span class="text-[10px] uppercase text-champagne font-bold">${h.cat} • ${h.photos.length} Photos</span>
+              <h4 class="font-serif text-lg font-bold">${h.name}</h4>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <button onclick="houses.find(x=>x.id==='${h.id}').published=!houses.find(x=>x.id==='${h.id}').published;persist()" class="px-3 py-1 rounded-full ${h.published?'bg-emerald-900 text-emerald-200':'bg-amber-900 text-amber-200'}">${h.published?'Published':'Hidden'}</button>
+              <button onclick="editHouse('${h.id}')" class="px-3 py-1 rounded-full border border-champagne/40 text-champagneLight">Edit</button>
+              <button onclick="if(confirm('Delete entire house design?')){houses=houses.filter(x=>x.id!=='${h.id}');persist()}" class="px-3 py-1 rounded-full border border-red-500/40 text-red-400">Delete</button>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            ${h.photos.map((p, idx) => `
+              <div class="relative w-20 bg-charcoal rounded-lg overflow-hidden border border-white/15">
+                <img src="${p}" class="w-20 h-16 object-cover" />
+                <div class="flex justify-between px-1 py-0.5 text-[10px]">
+                  <button onclick="movePhoto('${h.id}',${idx},-1)">◀</button>
+                  <button onclick="removePhoto('${h.id}',${idx})" class="text-red-400">✕</button>
+                  <button onclick="movePhoto('${h.id}',${idx},1)">▶</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    renderPublicGallery();
+  </script>
+</body>
+</html>
